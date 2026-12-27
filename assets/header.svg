@@ -1,20 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Hi, I'm Vladislav">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B6CFF"/><stop offset=".55" stop-color="#5B3DF0"/><stop offset="1" stop-color="#34209E"/></linearGradient><linearGradient id="l" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4DCFF"/></linearGradient><linearGradient id="r" x1="1" y1="0" x2=".1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#C9BAFF" stop-opacity=".5"/></linearGradient></defs>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B6CFF"/><stop offset=".55" stop-color="#5B3DF0"/><stop offset="1" stop-color="#34209E"/></linearGradient>
+  <linearGradient id="l" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4DCFF"/></linearGradient>
+  <linearGradient id="r" x1="1" y1="0" x2=".1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#C9BAFF" stop-opacity=".5"/></linearGradient>
+  <linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
 <style>
-.s{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}.d{animation:bob 9s ease-in-out infinite alternate}.k{animation:blink 1.100s steps(1) infinite}
+.s{transform-box:fill-box;transform-origin:center;animation:spin 60s linear infinite}
+.s2{transform-box:fill-box;transform-origin:center;animation:spin 45s linear infinite reverse}
+.d{animation:bob 9s ease-in-out infinite alternate}
 .w{opacity:0;animation:show 12s infinite}.w2{animation-delay:4s}.w3{animation-delay:8s}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{to{transform:translateY(16px)}}@keyframes blink{50%{opacity:0}}@keyframes show{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
-@media (prefers-reduced-motion:reduce){.s,.d,.k{animation:none}.w{animation:none}.w1{opacity:1}}
+.pill{animation:pillGlow 8s ease-in-out infinite}
+.p1{animation-delay:0s}.p2{animation-delay:2s}.p3{animation-delay:4s}.p4{animation-delay:6s}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes bob{to{transform:translateY(16px)}}
+@keyframes show{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
+@keyframes pillGlow{0%,70%,100%{fill:#332A5C}15%{fill:#4A3A8C}}
+@media (prefers-reduced-motion:reduce){.s,.s2,.d,.w,.pill{animation:none}.w1{opacity:1}}
 </style>
 <clipPath id="c"><rect width="1000" height="300" rx="40"/></clipPath>
 <g clip-path="url(#c)">
 <rect width="1000" height="300" fill="#1C172E"/>
 <g class="d"><path d="M790 -30c60 0 62 52 120 52s70-40 130-30v170c-60 20-70 70-120 70s-44-64-90-92-90-20-96-76 6-94 56-94z" fill="#4A33B8"/></g>
-<path class="s" d="M890 205l14 12 18-4 8 17 18 5-1 19 13 13-10 16 5 18-16 9-5 18-19-1-13 13-16-10-18 5-9-16-18-5 1-19-13-13 10-16-5-18 16-9 5-18 19 1z" fill="#8B6CFF" opacity=".5"/>
-<g transform="translate(56 50)"><path class="s" d="M100 0c16 0 22 14 36 18s28-4 40 7 6 26 11 40 18 21 18 36-13 22-18 36 1 29-11 40-26 3-40 8-20 18-36 18-22-14-36-18-28 3-40-8-6-26-11-40S-5 116-5 101s13-22 18-36S12 36 24 25s26-3 40-7S84 0 100 0z" fill="#2D2550"/><g transform="translate(36 36) scale(.25)"><rect width="512" height="512" rx="150" fill="url(#bg)"/><g transform="translate(0 -8)"><path fill="url(#r)" d="M398 128C408.500 128 415 138.800 410.300 148.200L296.500 375.800C279.800 409.200 232.200 409.200 215.500 375.800L201.200 347.200C196.600 338 196.800 327.100 201.700 318L292.400 149.500C299.400 136.300 313 128 328 128Z"/><path fill="url(#l)" d="M114 128C103.500 128 97 138.800 101.700 148.200L215.500 375.800C223.800 392.500 239.900 400.850 256 400.850C264 400.850 271.300 398.800 277.800 395L219.200 149.500C212.300 136.300 198.600 128 183.700 128Z"/></g></g></g>
+<path class="s2" d="M890 205l14 12 18-4 8 17 18 5-1 19 13 13-10 16 5 18-16 9-5 18-19-1-13 13-16-10-18 5-9-16-18-5 1-19-13-13 10-16-5-18 16-9 5-18 19 1z" fill="#8B6CFF" opacity=".5"/>
+<g transform="translate(56 50)">
+  <path class="s" d="M100 0c16 0 22 14 36 18s28-4 40 7 6 26 11 40 18 21 18 36-13 22-18 36 1 29-11 40-26 3-40 8-20 18-36 18-22-14-36-18-28 3-40-8-6-26-11-40S-5 116-5 101s13-22 18-36S12 36 24 25s26-3 40-7S84 0 100 0z" fill="#2D2550"/>
+  <g transform="translate(36 36) scale(.25)">
+    <rect width="512" height="512" rx="150" fill="url(#bg)"/>
+    <g transform="translate(0 -8)">
+      <path fill="url(#r)" d="M398 128C408.500 128 415 138.800 410.300 148.200L296.500 375.800C279.800 409.200 232.200 409.200 215.500 375.800L201.200 347.200C196.600 338 196.800 327.100 201.700 318L292.400 149.500C299.400 136.300 313 128 328 128Z"><animateTransform attributeName="transform" type="rotate" values="0 250 395;5 250 395;0 250 395;-2 250 395;0 250 395" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/></path>
+      <path fill="url(#l)" d="M114 128C103.500 128 97 138.800 101.700 148.200L215.500 375.800C223.800 392.500 239.900 400.850 256 400.850C264 400.850 271.300 398.800 277.800 395L219.200 149.500C212.300 136.300 198.600 128 183.700 128Z"><animateTransform attributeName="transform" type="rotate" values="0 256 395;-3 256 395;0 256 395;1.500 256 395;0 256 395" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/></path>
+    </g>
+  </g>
+</g>
 <g font-family="'Segoe UI Variable Display','Segoe UI',Inter,system-ui,-apple-system,sans-serif">
 <text x="312" y="92" font-size="26" fill="#CFC6F5">Hi, I'm</text>
 <text x="308" y="158" font-size="70" font-weight="600" fill="#fff" letter-spacing="-1.500">Vladislav</text>
-<g font-size="23" fill="#CFC6F5"><text class="w w1" x="312" y="202">I make Android and Windows apps</text><text class="w w2" x="312" y="202">Working on Veilgram</text><text class="w w3" x="312" y="202">I like things that work without the cloud</text></g>
-<g font-size="17" fill="#EDE8FF"><rect x="312" y="226" width="92" height="40" rx="12" fill="#332A5C"/><text x="358" y="252" text-anchor="middle">Kotlin</text><rect x="414" y="226" width="76" height="40" rx="12" fill="#332A5C"/><text x="452" y="252" text-anchor="middle">C++</text><rect x="500" y="226" width="96" height="40" rx="12" fill="#332A5C"/><text x="548" y="252" text-anchor="middle">Python</text><rect x="606" y="226" width="134" height="40" rx="12" fill="#332A5C"/><text x="673" y="252" text-anchor="middle">PowerShell</text></g>
-</g></g></svg>
+<g font-size="23" fill="#CFC6F5"><text class="w w1" x="312" y="202">I make Android and Windows apps</text><text class="w w2" x="312" y="202">Working on Veilgram &amp; Veilcord</text><text class="w w3" x="312" y="202">I like things that work without the cloud</text></g>
+<g font-size="17" fill="#EDE8FF">
+  <rect class="pill p1" x="312" y="226" width="92" height="40" rx="12" fill="#332A5C"/><text x="358" y="252" text-anchor="middle">Kotlin</text>
+  <rect class="pill p2" x="414" y="226" width="76" height="40" rx="12" fill="#332A5C"/><text x="452" y="252" text-anchor="middle">C++</text>
+  <rect class="pill p3" x="500" y="226" width="96" height="40" rx="12" fill="#332A5C"/><text x="548" y="252" text-anchor="middle">Python</text>
+  <rect class="pill p4" x="606" y="226" width="134" height="40" rx="12" fill="#332A5C"/><text x="673" y="252" text-anchor="middle">PowerShell</text>
+</g>
+</g>
+<rect y="0" width="260" height="300" fill="url(#shine)" transform="skewX(-18)" x="-400"><animate attributeName="x" values="-400;1250;1250" keyTimes="0;.32;1" dur="9s" begin="0s" repeatCount="indefinite"/></rect>
+</g>
+</svg>

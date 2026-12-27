@@ -1,7 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190" role="img" aria-label="Veilgram: Telegram client for Windows">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B6CFF"/><stop offset=".55" stop-color="#5B3DF0"/><stop offset="1" stop-color="#34209E"/></linearGradient><linearGradient id="l" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4DCFF"/></linearGradient><linearGradient id="r" x1="1" y1="0" x2=".1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#C9BAFF" stop-opacity=".5"/></linearGradient></defs>
-<rect width="1000" height="190" rx="36" fill="#1C172E"/>
-<g transform="translate(40 39) scale(.219)"><rect width="512" height="512" rx="118" fill="url(#bg)"/><g transform="translate(0 -8)"><path fill="url(#r)" d="M398 128C408.500 128 415 138.800 410.300 148.200L296.500 375.800C279.800 409.200 232.200 409.200 215.500 375.800L201.200 347.200C196.600 338 196.800 327.100 201.700 318L292.400 149.500C299.400 136.300 313 128 328 128Z"/><path fill="url(#l)" d="M114 128C103.500 128 97 138.800 101.700 148.200L215.500 375.800C223.800 392.500 239.900 400.850 256 400.850C264 400.850 271.300 398.800 277.800 395L219.200 149.500C212.300 136.300 198.600 128 183.700 128Z"/></g></g>
-<g font-family="'Segoe UI Variable Display','Segoe UI',Inter,system-ui,-apple-system,sans-serif"><text x="186" y="82" font-size="34" font-weight="600" fill="#fff">Veilgram</text><text x="186" y="116" font-size="20" fill="#CFC6F5">Telegram client for Windows. Tor, encrypted chats,</text><text x="186" y="143" font-size="20" fill="#CFC6F5">exteraGram plugins, three styles.</text></g>
-<rect x="850" y="71" width="110" height="48" rx="24" fill="#5B3DF0"/><path d="M890 95h28m-10-10l10 10-10 10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<style>
+.in{opacity:0;animation:in .7s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}}
+</style>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B6CFF"/><stop offset=".55" stop-color="#5B3DF0"/><stop offset="1" stop-color="#34209E"/></linearGradient>
+  <linearGradient id="l" x1=".1" y1="0" x2=".9" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4DCFF"/></linearGradient>
+  <linearGradient id="r" x1="1" y1="0" x2=".1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".78"/><stop offset="1" stop-color="#C9BAFF" stop-opacity=".5"/></linearGradient>
+  <linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<clipPath id="c"><rect width="1000" height="190" rx="36"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1000" height="190" fill="#1C172E"/>
+<g transform="translate(40 39) scale(.219)">
+  <rect width="512" height="512" rx="118" fill="url(#bg)"/>
+  <g transform="translate(0 -8)">
+    <path fill="url(#r)" d="M398 128C408.500 128 415 138.800 410.300 148.200L296.500 375.800C279.800 409.200 232.200 409.200 215.500 375.800L201.200 347.200C196.600 338 196.800 327.100 201.700 318L292.400 149.500C299.400 136.300 313 128 328 128Z"><animateTransform attributeName="transform" type="rotate" values="0 250 395;5 250 395;0 250 395;-2 250 395;0 250 395" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/></path>
+    <path fill="url(#l)" d="M114 128C103.500 128 97 138.800 101.700 148.200L215.500 375.800C223.800 392.500 239.900 400.850 256 400.850C264 400.850 271.300 398.800 277.800 395L219.200 149.500C212.300 136.300 198.600 128 183.700 128Z"><animateTransform attributeName="transform" type="rotate" values="0 256 395;-3 256 395;0 256 395;1.500 256 395;0 256 395" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines=".4 0 .6 1;.4 0 .6 1;.4 0 .6 1;.4 0 .6 1"/></path>
+  </g>
+</g>
+<g class="in" font-family="'Segoe UI Variable Display','Segoe UI',Inter,system-ui,-apple-system,sans-serif">
+  <text x="186" y="82" font-size="34" font-weight="600" fill="#fff">Veilgram</text>
+  <text x="186" y="116" font-size="20" fill="#CFC6F5">Telegram client for Windows. Tor, encrypted chats,</text>
+  <text x="186" y="143" font-size="20" fill="#CFC6F5">exteraGram plugins, three styles.</text>
+</g>
+<rect x="850" y="71" width="110" height="48" rx="24" fill="#5B3DF0"/>
+<path d="M890 95h28m-10-10l10 10-10 10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;7 0;0 0" dur="1.600s" repeatCount="indefinite"/></path>
+<rect y="0" width="260" height="190" fill="url(#shine)" transform="skewX(-18)" x="-400"><animate attributeName="x" values="-400;1200;1200" keyTimes="0;.35;1" dur="7s" begin="0s" repeatCount="indefinite"/></rect>
+</g>
 </svg>

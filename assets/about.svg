@@ -1,4 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="334" viewBox="0 0 1000 334" role="img" aria-label="What I do"><rect width="1000" height="334" rx="36" fill="#1C172E"/><g font-family="'Segoe UI Variable Display','Segoe UI',Inter,system-ui,-apple-system,sans-serif"><text x="40" y="62" font-size="30" font-weight="600" fill="#fff">What I do</text><rect x="36" y="92" width="928" height="62" rx="18" fill="#2A2344"/><circle cx="72" cy="123" r="21" fill="#43367E"/><path transform="translate(56 107)" d="M8 7h16v20H8zM13 23.500h6" stroke="#EDE8FF" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="112" y="130" font-size="21" fill="#EDE8FF">Android apps in Kotlin and Compose</text>
-<rect x="36" y="166" width="928" height="62" rx="18" fill="#2A2344"/><circle cx="72" cy="197" r="21" fill="#43367E"/><path transform="translate(56 181)" d="M5 7h22v15H5zM11 27h10M16 22v5" stroke="#EDE8FF" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="112" y="204" font-size="21" fill="#EDE8FF">Windows desktop, C++ and Qt</text>
-<rect x="36" y="240" width="928" height="62" rx="18" fill="#2A2344"/><circle cx="72" cy="271" r="21" fill="#43367E"/><path transform="translate(56 255)" d="M9 15v-3a7 7 0 0 1 14 0v3M7 15h18v12H7z" stroke="#EDE8FF" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="112" y="278" font-size="21" fill="#EDE8FF">Privacy, open source, self-hosting</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="334" viewBox="0 0 1000 334" role="img" aria-label="What I do">
+<defs>
+  <linearGradient id="shine"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+.row{opacity:0;animation:slideIn .7s cubic-bezier(.2,.8,.2,1) forwards}
+.r1{animation-delay:.05s}.r2{animation-delay:.2s}.r3{animation-delay:.35s}
+.card{animation:rowGlow 7.5s ease-in-out infinite}
+.c1{animation-delay:0s}.c2{animation-delay:2.5s}.c3{animation-delay:5s}
+.dot{animation:dotGlow 7.5s ease-in-out infinite}
+.d1{animation-delay:0s}.d2{animation-delay:2.5s}.d3{animation-delay:5s}
+.ico{transform-box:fill-box;transform-origin:center;animation:icoFloat 7.5s ease-in-out infinite}
+.i1{animation-delay:0s}.i2{animation-delay:2.5s}.i3{animation-delay:5s}
+@keyframes slideIn{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes rowGlow{0%,60%,100%{fill:#2A2344}20%{fill:#322955}}
+@keyframes dotGlow{0%,60%,100%{fill:#43367E}20%{fill:#5B3DF0}}
+@keyframes icoFloat{0%,60%,100%{transform:scale(1)}20%{transform:scale(1.12)}}
+@media (prefers-reduced-motion:reduce){.row,.card,.dot,.ico{animation:none;opacity:1}}
+</style>
+<clipPath id="c"><rect width="1000" height="334" rx="36"/></clipPath>
+<g clip-path="url(#c)">
+<rect width="1000" height="334" fill="#1C172E"/>
+<g font-family="'Segoe UI Variable Display','Segoe UI',Inter,system-ui,-apple-system,sans-serif">
+  <text x="40" y="62" font-size="30" font-weight="600" fill="#fff">What I do</text>
+  <g class="row r1">
+    <rect class="card c1" x="36" y="92" width="928" height="62" rx="18" fill="#2A2344"/>
+    <circle class="dot d1" cx="72" cy="123" r="21" fill="#43367E"/>
+    <path class="ico i1" transform="translate(56 107)" d="M8 7h16v20H8zM13 23.500h6" stroke="#EDE8FF" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="112" y="130" font-size="21" fill="#EDE8FF">Android apps in Kotlin and Compose</text>
+  </g>
+  <g class="row r2">
+    <rect class="card c2" x="36" y="166" width="928" height="62" rx="18" fill="#2A2344"/>
+    <circle class="dot d2" cx="72" cy="197" r="21" fill="#43367E"/>
+    <path class="ico i2" transform="translate(56 181)" d="M5 7h22v15H5zM11 27h10M16 22v5" stroke="#EDE8FF" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="112" y="204" font-size="21" fill="#EDE8FF">Windows desktop, C++ and Qt</text>
+  </g>
+  <g class="row r3">
+    <rect class="card c3" x="36" y="240" width="928" height="62" rx="18" fill="#2A2344"/>
+    <circle class="dot d3" cx="72" cy="271" r="21" fill="#43367E"/>
+    <path class="ico i3" transform="translate(56 255)" d="M9 15v-3a7 7 0 0 1 14 0v3M7 15h18v12H7z" stroke="#EDE8FF" stroke-width="2.200" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="112" y="278" font-size="21" fill="#EDE8FF">Privacy, open source, self-hosting</text>
+  </g>
+</g>
+<rect y="0" width="260" height="334" fill="url(#shine)" transform="skewX(-18)" x="-400"><animate attributeName="x" values="-400;1250;1250" keyTimes="0;.34;1" dur="8.5s" begin="1.8s" repeatCount="indefinite"/></rect>
+</g>
+</svg>
